@@ -1,0 +1,17 @@
+# Karan-Kavach Model Configuration
+
+models:
+  lexical:
+    enabled: true
+    type: "rule_based"
+  anomaly:
+    enabled: true
+    type: "isolation_forest"
+    contamination: 0.05
+  semantic:
+    enabled: true
+    type: "transformer_embedding"
+    model_name: "all-MiniLM-L6-v2"
+  adversarial:
+    enabled: true
+    type: "logistic_regression"

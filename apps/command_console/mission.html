@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>KARAN-KAVACH Mission Control</title>
+    <style>
+        :root {
+            --bg-dark: #07111F;
+            --bg-panel: #0B3A5B;
+            --accent-cyan: #00C2FF;
+            --status-success: #21C47B;
+            --text-main: #E2E8F0;
+        }
+        body {
+            background-color: var(--bg-dark);
+            color: var(--text-main);
+            font-family: 'Inter', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .mission-panel {
+            background-color: var(--bg-panel);
+            border: 1px solid var(--accent-cyan);
+            border-radius: 8px;
+            padding: 2rem;
+            width: 400px;
+            box-shadow: 0 0 20px rgba(0, 194, 255, 0.2);
+        }
+        h1 {
+            color: var(--accent-cyan);
+            font-size: 1.5rem;
+            text-align: center;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 2rem;
+        }
+        .status-row {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 1rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px solid rgba(255,255,255,0.1);
+        }
+        .check {
+            color: var(--status-success);
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="mission-panel">
+        <h1>Mission Control</h1>
+        <div class="status-row"><span>Target</span> <span>SIM-DEFENCE-01</span></div>
+        <div class="status-row"><span>Status</span> <span class="check">ACTIVE</span></div>
+        
+        <div style="margin-top: 2rem;">
+            <div class="status-row"><span>1. DISCOVER</span> <span class="check">✓</span></div>
+            <div class="status-row"><span>2. REASON</span> <span class="check">✓</span></div>
+            <div class="status-row"><span>3. VALIDATE</span> <span class="check">✓</span></div>
+            <div class="status-row"><span>4. REMEDIATE</span> <span class="check">✓</span></div>
+            <div class="status-row"><span>5. ASSURANCE</span> <span class="check">✓</span></div>
+        </div>
+        
+        <div style="margin-top: 2rem; text-align: center; color: var(--status-success);">
+            MISSION ACCOMPLISHED<br>
+            All fixes proven.
+        </div>
+    </div>
+</body>
+</html>

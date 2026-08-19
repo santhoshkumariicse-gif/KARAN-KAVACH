@@ -1,0 +1,12 @@
+# Karan-Kavach Base Thresholds
+
+thresholds:
+  low: 0.30
+  medium: 0.60
+  high: 0.80
+
+weights:
+  lexical: 0.15
+  anomaly: 0.25
+  semantic: 0.30
+  adversarial: 0.30
